@@ -28,4 +28,4 @@ Analyze Walmart sales data using **MySQL** to identify sales trends, top-perform
 ## Author
 **Daraga Ramakrishna**  
 Data Analyst | SQL | Python | Power BI | Tableau
-[LinkedIn Profile]([https://linkedin.com/in/yourname](https://www.linkedin.com/in/daraga-ramakrishna/))
+[LinkedIn Profile]https://www.linkedin.com/in/daraga-ramakrishna/
